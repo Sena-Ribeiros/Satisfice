@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "satisfice"
+version = "0.1.0"
+description = "A small CLI tool that triages decisions and forces constraints on low-stakes ones."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Joao Sena Ribeiro" }
+]
+dependencies = [
+    "platformdirs>=4.0",
+]
+
+[project.scripts]
+satisfice = "satisfice.cli:main"
+
+[tool.setuptools]
+packages = ["satisfice"]
